@@ -13,4 +13,4 @@ jobs:
     steps:
       - run: gh repo sync ${{ github.repository }} -b master
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ github.SYNC_TOKEN }}
